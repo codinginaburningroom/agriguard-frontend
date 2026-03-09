@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "AgriGuard",
+    "slug": "agriguard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2E7D32"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2E7D32"
+      },
+      "package": "app.agriguard.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "app.agriguard.mobile",
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2c5cc9b4-c129-4fa1-8c8c-5e3e32853ac7"
+      }
+    }
+  }
+}
